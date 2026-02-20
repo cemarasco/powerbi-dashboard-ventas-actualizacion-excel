@@ -1,0 +1,46 @@
+# 📊 Executive Sales Dashboard – Power BI
+
+Interactive sales dashboard developed in Power BI with dynamic connection to an Excel data source.  
+The project demonstrates data modeling, transformation (ETL), and automated refresh workflow.
+
+---
+
+## 🚀 Project Overview
+
+This dashboard was built to simulate a real Business Intelligence scenario where data is stored in Excel and needs to be visualized dynamically in Power BI.
+
+The model allows data updates by modifying the Excel source file and refreshing the dataset.
+
+---
+
+## 🛠️ Technologies Used
+
+- Power BI
+- Microsoft Excel
+- Power Query
+- Data Modeling
+- ETL (Extract, Transform, Load)
+
+---
+
+## 📈 Features
+
+- KPI card displaying total sales
+- Sales analysis by product
+- Regional segmentation (interactive slicer)
+- Time-based sales trend analysis
+- Dynamic connection to Excel data source
+
+---
+
+## 🔄 Data Refresh Workflow
+
+1. Update data in the Excel file.
+2. Save changes.
+3. Refresh dataset in Power BI.
+4. Dashboard visuals update automatically.
+
+---
+
+  ## 🎯 Objective
+  To demonstrate the development of a structured, interactive, and refresh-enabled BI dashboard using Power BI connected to Excel.
